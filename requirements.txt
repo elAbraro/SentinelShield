@@ -1,0 +1,11 @@
+Flask==3.0.3
+flask-cors==4.0.0
+transformers==4.43.3
+safetensors>=0.4.3
+huggingface-hub>=0.23.0
+# For CPU-only PyTorch on Windows, install separately if needed:
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# Optional (used by your existing read.py tooling)
+pyarrow>=15.0.0
+pandas>=2.2.0
