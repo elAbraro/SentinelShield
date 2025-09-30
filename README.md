@@ -1,4 +1,4 @@
-# Sentinel Shield MVP (Hackathon)
+# Sentinel Shield MVP 
 
 ## Backend (Flask)
 1. Create venv and install deps (Windows PowerShell):
